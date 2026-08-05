@@ -1,0 +1,35 @@
+:root {
+  /* 60% Background (Neutral Light) */
+  --md-default-bg-color: #F8F9FA;
+  --md-default-bg-color--light: #FFFFFF;
+  --md-default-bg-color--lighter: #FFFFFF;
+  --md-default-bg-color--lightest: #FFFFFF;
+
+  /* 30% Typography & Structure (Neutral Dark) */
+  --md-default-fg-color: #2D3748;
+  --md-default-fg-color--light: #1A202C;
+  --md-default-fg-color--lighter: #2D3748;
+  --md-default-fg-color--lightest: #2D3748;
+  
+  /* 10% Accent (Action Items) */
+  --md-primary-fg-color: #1E3A8A;
+  --md-primary-fg-color--light: #2563EB;
+  --md-primary-fg-color--dark: #1E3A8A;
+  --md-primary-bg-color: #FFFFFF;
+  --md-primary-bg-color--light: #FFFFFF;
+  
+  --md-accent-fg-color: #2563EB;
+  --md-accent-fg-color--transparent: rgba(37, 99, 235, 0.1);
+  --md-accent-bg-color: #FFFFFF;
+  --md-accent-bg-color--light: #FFFFFF;
+
+  /* Typesetting overrides for readability */
+  --md-text-font-family: "Inter", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+  --md-code-font-family: "Roboto Mono", SFMono-Regular, Consolas, Menlo, monospace;
+}
+
+[data-md-color-scheme="slate"] {
+  /* Slate/Dark mode is disabled or configured to use default corporate colors if somehow activated */
+  --md-default-bg-color: #1A202C;
+  --md-default-fg-color: #F8F9FA;
+}
