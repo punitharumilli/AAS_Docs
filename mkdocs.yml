@@ -3,7 +3,6 @@ site_description: Corporate Wiki for Asset Administration Shell and IDTA standar
 site_author: IDTA
 theme:
   name: material
-  custom_dir: docs/overrides
   font:
     text: Inter
     code: Roboto Mono

@@ -1,6 +1,6 @@
 # Industrial Digital Twin Association (IDTA)
 
-![AAS Hero](../assets/images/aas_hero_image.png)
+![AAS Hero](assets/images/aas_hero_image.png)
 
 ## Standard Definition (Official IDTA)
 
