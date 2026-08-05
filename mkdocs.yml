@@ -1,0 +1,72 @@
+site_name: Asset Administration Shell (AAS) Wiki
+site_description: Corporate Wiki for Asset Administration Shell and IDTA standards
+site_author: IDTA
+theme:
+  name: material
+  custom_dir: docs/overrides
+  font:
+    text: Inter
+    code: Roboto Mono
+  palette:
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Palette toggle for dark mode (though corporate usually stays light, adding for completeness, but sticking to requested colors)
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.magiclink
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - def_list
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Concepts:
+      - AAS Deep Dive: concepts/aas.md
+      - Submodels: concepts/submodels.md
+  - Scenarios:
+      - Current vs Future: scenarios/current-vs-future.md
+      - Interoperability Challenge: scenarios/interoperability.md
+  - Ecosystem View: ecosystem.md
+  - Summary & Key Takeaways: summary.md
